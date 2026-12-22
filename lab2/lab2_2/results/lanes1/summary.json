@@ -1,0 +1,26 @@
+{
+  "name": "lanes1",
+  "status": "ok",
+  "architecture_params": {
+    "LANES": 1
+  },
+  "functional_params": {
+    "IN_H": 5,
+    "IN_W": 6,
+    "IN_C": 2,
+    "OUT_C": 3,
+    "K_H": 3,
+    "K_W": 3,
+    "STRIDE": 1,
+    "PAD": 1
+  },
+  "clock_period_ns": 10.0,
+  "run_directory": "/tmp/team11lab2.F25ObH/lanes1/build/dse/runs/lanes1_20261222T101725Z_0fd4daf5",
+  "library_reused": false,
+  "functional_test": "not_run_by_dse",
+  "mapped_top": "conv_accel_IN_H5_IN_W6_IN_C2_OUT_C3_K_H3_K_W3_STRIDE1_PAD1_LANES1",
+  "cell_count": 2263,
+  "cell_area_um2": 9851.481,
+  "worst_slack_ns": 4.215,
+  "timing_met": true
+}

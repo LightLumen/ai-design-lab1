@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,architecture_params,run_directory
+lanes8,ok,4592,15878.231,3.736,True,10.0,"{""LANES"": 8}",/tmp/team11lab2.F25ObH/lanes8/build/dse/runs/lanes8_20261222T102022Z_5f8fea77

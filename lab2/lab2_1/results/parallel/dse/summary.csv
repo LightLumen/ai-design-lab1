@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,mean_cpi,eligible,rtl_fingerprint,comparison_fingerprint,run_directory
+parallel,ok,32830,148769.461,19.121,True,30.0,2.8594622359642226,True,ded8b65c32b58b47d2696f8ef21bbedbc03543dd788b81f346ed5145eeafc562,93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085,/tmp/team11lab2.BpBwF7/parallel/build/dse/runs/parallel_20261222T102659Z_549646d5

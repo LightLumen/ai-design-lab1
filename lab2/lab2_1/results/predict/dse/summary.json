@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "predict",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "99f1b6a27ed691de94c423292620b70ec1922867fe7b02427c366671df780cfc",
+  "run_directory": "/tmp/team11lab2.BpBwF7/predict/build/dse/runs/predict_20261222T103457Z_94baff7f",
+  "library_reused": false,
+  "mean_cpi": 3.8196098178454276,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "b5880b6918a65e070387b6de4d1b4b4eab241b28f698cf2ab0c5b8cc40422e11",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 30076,
+  "cell_area_um2": 141423.609,
+  "worst_slack_ns": 19.045,
+  "timing_met": true
+}

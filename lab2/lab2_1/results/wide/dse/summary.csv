@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,mean_cpi,eligible,rtl_fingerprint,comparison_fingerprint,run_directory
+wide,ok,31000,144095.151,19.017,True,30.0,2.9641361993402024,True,49139fe0704d56876059d6898702be1537d1c476eb5ffce11c393733c7b08f1f,93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085,/tmp/team11lab2.BpBwF7/wide/build/dse/runs/wide_20261222T102700Z_2d3698d3

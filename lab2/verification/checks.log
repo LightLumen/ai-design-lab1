@@ -1,0 +1,8 @@
+XLab tc-01a0e839f839 Python 3.8.10
+Default config [('MUL_BITS', '64'), ('FORWARD', '1'), ('REFILL_BYPASS', '1'), ('PREDICT', '1'), ('STEPS', '64')]
+PASS 4352_CALCULATIONS_17_ALU_ops_register_and_immediate {'cycles': 16777, 'instructions': 4609, 'terminal_status': 2}
+PASS 72_conditional_branches_8_types_9_operands_each {'cycles': 776, 'instructions': 190, 'terminal_status': 2}
+PASS backward_prediction_recovery_and_JSR_low_bits_mask_link {'cycles': 41, 'instructions': 15, 'terminal_status': 2}
+PASS illegal_PAL_precise_termination {'cycles': 10, 'instructions': 1, 'terminal_status': 3}
+PASS out_of_bounds_load_precise_termination {'cycles': 10, 'instructions': 1, 'terminal_status': 1}
+ALL DIRECTED CPU CHECKS PASSED

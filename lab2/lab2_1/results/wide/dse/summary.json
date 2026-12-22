@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "wide",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "49139fe0704d56876059d6898702be1537d1c476eb5ffce11c393733c7b08f1f",
+  "run_directory": "/tmp/team11lab2.BpBwF7/wide/build/dse/runs/wide_20261222T102700Z_2d3698d3",
+  "library_reused": false,
+  "mean_cpi": 2.9641361993402024,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "f5e9948518a98bf5bde3048a75290f797e5570774e404dae65b0c3abc7278b30",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 31000,
+  "cell_area_um2": 144095.151,
+  "worst_slack_ns": 19.017,
+  "timing_met": true
+}

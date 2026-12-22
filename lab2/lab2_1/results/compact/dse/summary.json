@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "compact",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "a9c093f5ae72b41ff75733a2d3ebd17c37bd3fa6f4174e1409582d6f51650888",
+  "run_directory": "/tmp/team11lab2.BpBwF7/compact/build/dse/runs/compact_20261222T102655Z_2f1d17f5",
+  "library_reused": false,
+  "mean_cpi": 4.514829873390337,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "466ae4f5016a723e808592a21be27931749a4b0b8bb624e38e1347a92c3490cd",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 29556,
+  "cell_area_um2": 139895.074,
+  "worst_slack_ns": 20.936,
+  "timing_met": true
+}

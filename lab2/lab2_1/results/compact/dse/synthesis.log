@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "build/sim/vcs/compact_20261222T102048Z_02f312c4/summary.json" --name compact
+Prepared library: /tmp/team11lab2.BpBwF7/compact/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /tmp/team11lab2.BpBwF7/compact/build/dse/runs/compact_20261222T102655Z_2f1d17f5
+Cell Area: 139895.074 um^2; cells: 29556; worst slack: 20.936 ns; timing: MET
+Mean CPI: 4.514829873; eligible: True
+Summary: /tmp/team11lab2.BpBwF7/compact/build/dse/runs/compact_20261222T102655Z_2f1d17f5/summary.json

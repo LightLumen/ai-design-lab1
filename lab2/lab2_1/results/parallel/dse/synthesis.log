@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "build/sim/vcs/parallel_20261222T102048Z_b420de65/summary.json" --name parallel
+Prepared library: /tmp/team11lab2.BpBwF7/parallel/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /tmp/team11lab2.BpBwF7/parallel/build/dse/runs/parallel_20261222T102659Z_549646d5
+Cell Area: 148769.461 um^2; cells: 32830; worst slack: 19.121 ns; timing: MET
+Mean CPI: 2.859462236; eligible: True
+Summary: /tmp/team11lab2.BpBwF7/parallel/build/dse/runs/parallel_20261222T102659Z_549646d5/summary.json

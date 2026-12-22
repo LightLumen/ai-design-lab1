@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "bypass",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "78cab3bd5790882cf91018133196c3c1c785e153bfdb20522e6daae004842911",
+  "run_directory": "/tmp/team11lab2.BpBwF7/bypass/build/dse/runs/bypass_20261222T103422Z_906e9206",
+  "library_reused": false,
+  "mean_cpi": 4.083728966728805,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "c8a473bd0ee68f7a604d20d431a206dbe846f6b5f743d083a956d35a3e27a7dc",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 29805,
+  "cell_area_um2": 140518.951,
+  "worst_slack_ns": 20.86,
+  "timing_met": true
+}

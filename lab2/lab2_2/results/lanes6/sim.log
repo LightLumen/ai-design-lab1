@@ -1,0 +1,37 @@
+Command: /tmp/team11lab2.F25ObH/lanes6/build/vcs/./simv -l sim.log
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:17 2026
+[FRAME] C01 frame 1: 4 outputs in 4 cycles
+[PASS] C01 tiny_signed
+[FRAME] C05 frame 1: reset during a stall after 2/12 outputs
+[FRAME] C02 frame 1: 2 outputs in 12 cycles
+[PASS] C02 signed_extremes
+[FRAME] C05 frame 2: 12 outputs in 24 cycles
+[PASS] C05 reset_and_recovery
+[FRAME] C04 frame 1: 18 outputs in 54 cycles
+[FRAME] C04 frame 2: 18 outputs in 54 cycles
+[PASS] C04 rectangular_stride_and_busy
+[FRAME] C08 frame 1: 90 outputs in 270 cycles
+[PASS] C08 signed_cancellation
+[FRAME] C09 frame 1: 90 outputs in 270 cycles
+[PASS] C09 dense_seed37
+[FRAME] C10 frame 1: 90 outputs in 270 cycles
+[FRAME] C03 frame 1: 90 outputs in 334 cycles
+[FRAME] C06 frame 1: 90 outputs in 334 cycles
+[FRAME] C07 frame 1: 90 outputs in 334 cycles
+[FRAME] C10 frame 2: 90 outputs in 270 cycles
+[PASS] C10 dense_reload_seed83_109
+[FRAME] C07 frame 2: 90 outputs in 270 cycles
+[PASS] C07 sparse_corner_channels
+[FRAME] C03 frame 2: 90 outputs in 334 cycles
+[PASS] C03 padding_and_backpressure
+[FRAME] C06 frame 2: 90 outputs in 334 cycles
+[PASS] C06 zero_after_nonzero
+ALL TEST CASES PASSED (10/10)
+$finish called from file "src/conv_accel_tb.sv", line 499.
+$finish at simulation time 8616 ns
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 8616000 ps
+CPU Time:      1.190 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:17:19 2026

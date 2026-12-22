@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,mean_cpi,eligible,rtl_fingerprint,comparison_fingerprint,run_directory
+bypass,ok,29805,140518.951,20.86,True,30.0,4.083728966728805,True,78cab3bd5790882cf91018133196c3c1c785e153bfdb20522e6daae004842911,93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085,/tmp/team11lab2.BpBwF7/bypass/build/dse/runs/bypass_20261222T103422Z_906e9206

@@ -1,0 +1,48 @@
+{
+  "conditions": {
+    "top": "conv_accel",
+    "corner": "typical, 1.2 V, 25 C",
+    "clock_period_ns": 10.0,
+    "clock_model": "ideal",
+    "input_delay_ns": 1.0,
+    "output_delay_ns": 1.0,
+    "data_input_transition_ns": 0.1,
+    "output_load_pf": 0.01,
+    "synthesis_effort": "medium",
+    "max_cpus": 2,
+    "area_unit": "um^2",
+    "power_analysis": false
+  },
+  "functional_params": {
+    "IN_H": 5,
+    "IN_W": 6,
+    "IN_C": 2,
+    "OUT_C": 3,
+    "K_H": 3,
+    "K_W": 3,
+    "STRIDE": 1,
+    "PAD": 1
+  },
+  "architecture_params": {
+    "LANES": 9
+  },
+  "rtl_files": [
+    "src/conv_accel.v"
+  ],
+  "input_files": [
+    {
+      "path": "src/conv_accel.v",
+      "sha256": "fb62d57600e0f95f3adaef16ac16516dc0cd5036247336815e33c13983c493d5"
+    },
+    {
+      "path": "src/conv_accel_tb.sv",
+      "sha256": "1d3a1c727dbca0bf558ed2532de3a9be40818a88e40281815c2e0c22d5f1803b"
+    }
+  ],
+  "genus_executable": "/opt/eda/Cadence/GENUS191/bin/genus",
+  "constraint_sha256": "00912f347cc018676244b7d673e4fd4dc1319225e22c36578f8a830da6f72959",
+  "synthesis_script_sha256": "cb6a159718be06ce160714c03de2b568e30b3a50b9813adddb1e8fc1fe7794ab",
+  "runner_sha256": "5ae1c0a04b9c7225c67cc241c3218198f7b32fca76d7d018593b6b13c6277af5",
+  "library_sha256": "d80ed67b5e298d2fb8138d5a4c7d8fca5c75d19c83a717ed6d2dd0e21c963a3e",
+  "created_utc": "20261222T101831Z"
+}

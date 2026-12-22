@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "build/sim/vcs/predict_20261222T102048Z_b248cf06/summary.json" --name predict
+Prepared library: /tmp/team11lab2.BpBwF7/predict/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /tmp/team11lab2.BpBwF7/predict/build/dse/runs/predict_20261222T103457Z_94baff7f
+Cell Area: 141423.609 um^2; cells: 30076; worst slack: 19.045 ns; timing: MET
+Mean CPI: 3.819609818; eligible: True
+Summary: /tmp/team11lab2.BpBwF7/predict/build/dse/runs/predict_20261222T103457Z_94baff7f/summary.json

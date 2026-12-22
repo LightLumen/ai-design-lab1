@@ -1,4 +1,12 @@
-# AI Design Lab1
+# AI Design Labs
+
+## [Lab 2 · 五级流水线 CPU 与卷积加速核](lab2/README.md)
+
+第 11 组的两项设计各完成 6 组全量仿真与综合。默认 CPU 通过 56/56，平均 CPI 为 2.859462。默认卷积核通过 10/10，三帧平均为 90 周期。
+
+[下载提交包](lab2/Lab2_Report_team11.zip) · [阅读实验报告](lab2/Lab2_Report_team11.pdf) · [复现与核验](lab2/README.md)
+
+## Lab 1
 
 数字电路设计课程 Lab1：Winograd 一维卷积、CORDIC 旋转和双缓冲控制器的 RTL 实现与功能验证。使用 SystemVerilog-2012，支持 Icarus Verilog 本地仿真。
 

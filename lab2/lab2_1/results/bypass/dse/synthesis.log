@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "build/sim/vcs/bypass_20261222T102048Z_965cf965/summary.json" --name bypass
+Prepared library: /tmp/team11lab2.BpBwF7/bypass/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /tmp/team11lab2.BpBwF7/bypass/build/dse/runs/bypass_20261222T103422Z_906e9206
+Cell Area: 140518.951 um^2; cells: 29805; worst slack: 20.860 ns; timing: MET
+Mean CPI: 4.083728967; eligible: True
+Summary: /tmp/team11lab2.BpBwF7/bypass/build/dse/runs/bypass_20261222T103422Z_906e9206/summary.json

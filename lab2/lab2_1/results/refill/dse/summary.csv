@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,mean_cpi,eligible,rtl_fingerprint,comparison_fingerprint,run_directory
+refill,ok,29916,140622.226,20.86,True,30.0,3.9042374859816036,True,f6a1d04d0e9efec2cc11ef3bc61c6705ea9103bed5ec67421e414070307039ec,93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085,/tmp/team11lab2.BpBwF7/refill/build/dse/runs/refill_20261222T103432Z_ea14d8d6

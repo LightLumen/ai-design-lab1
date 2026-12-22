@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "build/sim/vcs/wide_20261222T102048Z_b14b8fbd/summary.json" --name wide
+Prepared library: /tmp/team11lab2.BpBwF7/wide/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /tmp/team11lab2.BpBwF7/wide/build/dse/runs/wide_20261222T102700Z_2d3698d3
+Cell Area: 144095.151 um^2; cells: 31000; worst slack: 19.017 ns; timing: MET
+Mean CPI: 2.964136199; eligible: True
+Summary: /tmp/team11lab2.BpBwF7/wide/build/dse/runs/wide_20261222T102700Z_2d3698d3/summary.json

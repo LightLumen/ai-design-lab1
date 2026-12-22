@@ -1,0 +1,111 @@
+xrun(64): 21.09-s013: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	21.09-s013: Started on Dec 22, 2026 at 10:18:20 UTC
+xrun
+	-64bit
+	-sv
+	-top conv_accel_tb
+	-f run/conv.f
+		src/conv_accel.v
+		src/conv_accel_tb.sv
+	-xmlibdirname build/xrun/xcelium.d
+	-l build/xrun/sim.log
+file: src/conv_accel.v
+	module worklib.conv_accel:v
+		errors: 0, warnings: 0
+file: src/conv_accel_tb.sv
+	module worklib.conv_accel_case:sv
+		errors: 0, warnings: 0
+	module worklib.conv_accel_tb:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		conv_accel_tb
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: ...........
+                image[(IN_H*IN_W-1)*IN_C+1] = 47;
+                    |
+xmelab: *W,BNDMEM (./src/conv_accel_tb.sv,345|20): Memory index out of declared bounds.
+......... Done
+	Generating native compiled code:
+		worklib.conv_accel_case:sv <0x1c561f2c>
+			streams:  10, words: 35424
+		worklib.conv_accel_case:sv <0x7b322b6a>
+			streams:  10, words: 34680
+		worklib.conv_accel_case:sv <0x5fcf772a>
+			streams:  10, words: 34954
+		worklib.conv_accel_case:sv <0x4b921af1>
+			streams:  10, words: 36455
+		worklib.conv_accel_case:sv <0x4e9323d9>
+			streams:  10, words: 35371
+		worklib.conv_accel_case:sv <0x10a2eca8>
+			streams:  10, words: 35208
+		worklib.conv_accel_case:sv <0x37b3e059>
+			streams:  10, words: 34995
+		worklib.conv_accel_case:sv <0x082a448d>
+			streams:  10, words: 35428
+		worklib.conv_accel_case:sv <0x3cde38bb>
+			streams:  10, words: 35558
+		worklib.conv_accel_case:sv <0x32cab719>
+			streams:  10, words: 35361
+		worklib.conv_accel_tb:sv <0x047da846>
+			streams:  13, words: 11253
+		worklib.conv_accel:v <0x239fac98>
+			streams:  32, words: 12808
+		worklib.conv_accel:v <0x08aea0e5>
+			streams:  33, words: 13012
+		worklib.conv_accel:v <0x25197218>
+			streams:  33, words: 13444
+		worklib.conv_accel:v <0x12db3c64>
+			streams:  32, words: 12819
+		worklib.conv_accel:v <0x2b08c861>
+			streams:  33, words: 13228
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                  Instances  Unique
+		Modules:                 21       3
+		Registers:              547      61
+		Scalar wires:           274       -
+		Vectored wires:        2246       -
+		Always blocks:           21       3
+		Initial blocks:          12       3
+		Cont. assignments:     2082      19
+		Pseudo assignments:      10      10
+		Simulation timescale:   1ps
+	Writing initial simulation snapshot: worklib.conv_accel_tb:sv
+Loading snapshot worklib.conv_accel_tb:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /opt/eda/Cadence/XCELIUM2109/tools/xcelium/files/xmsimrc
+xcelium> run
+[FRAME] C01 frame 1: 4 outputs in 4 cycles
+[PASS] C01 tiny_signed
+[FRAME] C05 frame 1: reset during a stall after 2/12 outputs
+[FRAME] C02 frame 1: 2 outputs in 4 cycles
+[PASS] C02 signed_extremes
+[FRAME] C05 frame 2: 12 outputs in 12 cycles
+[PASS] C05 reset_and_recovery
+[FRAME] C04 frame 1: 18 outputs in 18 cycles
+[FRAME] C04 frame 2: 18 outputs in 18 cycles
+[PASS] C04 rectangular_stride_and_busy
+[FRAME] C10 frame 1: 90 outputs in 90 cycles
+[FRAME] C09 frame 1: 90 outputs in 90 cycles
+[PASS] C09 dense_seed37
+[FRAME] C08 frame 1: 90 outputs in 90 cycles
+[PASS] C08 signed_cancellation
+[FRAME] C06 frame 1: 90 outputs in 126 cycles
+[FRAME] C03 frame 1: 90 outputs in 126 cycles
+[FRAME] C07 frame 1: 90 outputs in 126 cycles
+[FRAME] C10 frame 2: 90 outputs in 90 cycles
+[PASS] C10 dense_reload_seed83_109
+[FRAME] C03 frame 2: 90 outputs in 126 cycles
+[PASS] C03 padding_and_backpressure
+[FRAME] C06 frame 2: 90 outputs in 126 cycles
+[PASS] C06 zero_after_nonzero
+[FRAME] C07 frame 2: 90 outputs in 90 cycles
+[PASS] C07 sparse_corner_channels
+ALL TEST CASES PASSED (10/10)
+Simulation complete via $finish(1) at time 4636 NS + 1
+./src/conv_accel_tb.sv:499         $finish;
+xcelium> exit
+TOOL:	xrun(64)	21.09-s013: Exiting on Dec 22, 2026 at 10:18:24 UTC  (total: 00:00:04)

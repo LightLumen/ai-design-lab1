@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "refill",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "f6a1d04d0e9efec2cc11ef3bc61c6705ea9103bed5ec67421e414070307039ec",
+  "run_directory": "/tmp/team11lab2.BpBwF7/refill/build/dse/runs/refill_20261222T103432Z_ea14d8d6",
+  "library_reused": false,
+  "mean_cpi": 3.9042374859816036,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "5224bdbf52cf230cb025a31e634a0f471ff5e9d37ab716b7b0fc55285b712a03",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 29916,
+  "cell_area_um2": 140622.226,
+  "worst_slack_ns": 20.86,
+  "timing_met": true
+}

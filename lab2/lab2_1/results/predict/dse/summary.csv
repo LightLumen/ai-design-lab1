@@ -1,0 +1,2 @@
+name,status,cell_count,cell_area_um2,worst_slack_ns,timing_met,clock_period_ns,mean_cpi,eligible,rtl_fingerprint,comparison_fingerprint,run_directory
+predict,ok,30076,141423.609,19.045,True,30.0,3.8196098178454276,True,99f1b6a27ed691de94c423292620b70ec1922867fe7b02427c366671df780cfc,93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085,/tmp/team11lab2.BpBwF7/predict/build/dse/runs/predict_20261222T103457Z_94baff7f

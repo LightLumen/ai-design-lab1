@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "parallel",
+  "status": "ok",
+  "clock_period_ns": 30.0,
+  "rtl_fingerprint": "ded8b65c32b58b47d2696f8ef21bbedbc03543dd788b81f346ed5145eeafc562",
+  "run_directory": "/tmp/team11lab2.BpBwF7/parallel/build/dse/runs/parallel_20261222T102659Z_549646d5",
+  "library_reused": false,
+  "mean_cpi": 2.8594622359642226,
+  "eligible": true,
+  "functional_test": "passed_56_of_56",
+  "eligibility_reasons": [],
+  "validation_fingerprint": "bedbd8b4b8569f295087aafaed367ce0ee30e0c5a8d8eb9b51d6b24cbe152b67",
+  "simulation_summary_sha256": "037f29b03e55439a70c63537d6e653c9cadbebfaa3b2c6b318795519527967a9",
+  "comparison_fingerprint": "93bc617972ec7ed8107d6d33767297c5fc3ff5a202b526f07903b3e59f45b085",
+  "mapped_top": "core_area",
+  "cell_count": 32830,
+  "cell_area_um2": 148769.461,
+  "worst_slack_ns": 19.121,
+  "timing_met": true
+}

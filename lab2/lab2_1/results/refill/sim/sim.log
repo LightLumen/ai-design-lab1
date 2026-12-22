@@ -1,0 +1,672 @@
+===== 00-halt =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=9 instructions=1 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                  670
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 67000 ps
+CPU Time:      1.230 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:07 2026
+===== 00-mult-add_short =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=124 instructions=15 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                 6420
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 642000 ps
+CPU Time:      1.110 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:13 2026
+===== 01-noop =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=1759 instructions=501 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                88170
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 8817000 ps
+CPU Time:      1.020 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:19 2026
+===== 02-add =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=65 instructions=17 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                 3470
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 347000 ps
+CPU Time:      1.210 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:26 2026
+===== 03-mult-add-parallel =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=90084 instructions=10028 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              4504420
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 450442000 ps
+CPU Time:      1.250 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:33 2026
+===== 03-mult-add =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=2392 instructions=267 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               119820
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 11982000 ps
+CPU Time:      1.150 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:41 2026
+===== 03-mult-stall =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=2816 instructions=178 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               141020
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 14102000 ps
+CPU Time:      0.910 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:47 2026
+===== 04-branch =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=1760 instructions=502 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                88220
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 8822000 ps
+CPU Time:      0.920 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:21:53 2026
+===== 05-loop =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:21 2026
+[RESULT] cycles=1033 instructions=512 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                51870
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5187000 ps
+CPU Time:      0.920 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:00 2026
+===== 05-loop1 =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=1809 instructions=1278 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                90670
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 9067000 ps
+CPU Time:      0.920 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:06 2026
+===== 06-mult-lda =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=1352 instructions=279 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                67820
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6782000 ps
+CPU Time:      0.920 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:12 2026
+===== 07-btest1 =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=1168 instructions=228 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                58620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5862000 ps
+CPU Time:      0.930 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:18 2026
+===== 07-btest2 =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=2007 instructions=453 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               100570
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 10057000 ps
+CPU Time:      0.960 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:24 2026
+===== 08-parallel =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=268 instructions=195 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                13620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1362000 ps
+CPU Time:      0.950 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:30 2026
+===== 08-parallel_long =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=1124 instructions=911 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                56420
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5642000 ps
+CPU Time:      0.960 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:37 2026
+===== 10-mult-ldq-nobranch =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=1253 instructions=218 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                62870
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6287000 ps
+CPU Time:      1.000 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:22:43 2026
+===== 10-mult-ldq =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=1379 instructions=326 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                69170
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6917000 ps
+CPU Time:      1.020 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:22:49 2026
+===== 11-evens =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=157 instructions=83 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                 8070
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 807000 ps
+CPU Time:      1.140 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:22:56 2026
+===== 11-evens_long =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:22 2026
+[RESULT] cycles=473 instructions=319 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                23870
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2387000 ps
+CPU Time:      1.050 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:23:02 2026
+===== 12-copy =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=505 instructions=131 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                25470
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2547000 ps
+CPU Time:      1.040 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:23:08 2026
+===== 12-copy_long =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=1050 instructions=591 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                52720
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5272000 ps
+CPU Time:      1.070 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:23:14 2026
+===== 13-matrix =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=61698 instructions=8412 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              3085120
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 308512000 ps
+CPU Time:      1.210 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:23:21 2026
+===== all_JL =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=56503 instructions=16339 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              2825370
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 282537000 ps
+CPU Time:      1.240 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:23:27 2026
+===== badnewarr =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=220 instructions=50 terminal_status=3
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                11220
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1122000 ps
+CPU Time:      1.150 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:23:33 2026
+===== badsub =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=1928 instructions=554 terminal_status=3
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                96620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 9662000 ps
+CPU Time:      1.130 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:23:40 2026
+===== binary_JL =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=42640 instructions=12674 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              2132220
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 213222000 ps
+CPU Time:      1.120 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:23:46 2026
+===== btest1 =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=1175 instructions=230 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                58970
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5897000 ps
+CPU Time:      1.070 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:23:53 2026
+===== btest2 =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=2015 instructions=456 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               100970
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 10097000 ps
+CPU Time:      1.100 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:23:59 2026
+===== bubble =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:23 2026
+[RESULT] cycles=12354 instructions=3462 terminal_status=3
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               617920
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 61792000 ps
+CPU Time:      1.200 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:24:05 2026
+===== bubble_test =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=59883 instructions=17498 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              2994370
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 299437000 ps
+CPU Time:      1.190 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:24:12 2026
+===== char_at_test =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=3239 instructions=962 terminal_status=3
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               162170
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 16217000 ps
+CPU Time:      1.070 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:24:18 2026
+===== copy =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=505 instructions=131 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                25470
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2547000 ps
+CPU Time:      0.960 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:24:24 2026
+===== copy_long =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=1050 instructions=591 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                52720
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5272000 ps
+CPU Time:      1.010 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:24:32 2026
+===== evens =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=157 instructions=83 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                 8070
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 807000 ps
+CPU Time:      1.000 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:24:38 2026
+===== evens_long =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=473 instructions=319 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                23870
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2387000 ps
+CPU Time:      1.080 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:24:44 2026
+===== factorial =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=13293 instructions=4454 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               664870
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 66487000 ps
+CPU Time:      1.070 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:24:50 2026
+===== fib =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=343 instructions=148 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                17370
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1737000 ps
+CPU Time:      0.990 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:24:56 2026
+===== fib_long =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:24 2026
+[RESULT] cycles=970 instructions=628 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                48720
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 4872000 ps
+CPU Time:      1.030 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:25:03 2026
+===== fib_rec =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=27628 instructions=12943 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              1381620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 138162000 ps
+CPU Time:      1.120 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:25:09 2026
+===== halt =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=9 instructions=1 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                  670
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 67000 ps
+CPU Time:      1.090 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:25:16 2026
+===== insertion =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=1287 instructions=599 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                64570
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6457000 ps
+CPU Time:      1.020 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:25:23 2026
+===== merge_sort =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=92537 instructions=32203 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              4627070
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 462707000 ps
+CPU Time:      1.180 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:25:29 2026
+===== mult =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=1379 instructions=326 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                69170
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6917000 ps
+CPU Time:      1.040 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:25:36 2026
+===== mult_noLSQ_nobranch =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=1352 instructions=279 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                67820
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6782000 ps
+CPU Time:      1.020 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:25:42 2026
+===== objsort =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=73459 instructions=19705 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time              3673170
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 367317000 ps
+CPU Time:      1.180 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:25:48 2026
+===== parallel =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=268 instructions=195 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                13620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1362000 ps
+CPU Time:      0.960 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:25:55 2026
+===== parallel_long =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:25 2026
+[RESULT] cycles=1124 instructions=911 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                56420
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5642000 ps
+CPU Time:      1.000 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:26:01 2026
+===== parsort =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=17061 instructions=11107 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               853270
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 85327000 ps
+CPU Time:      1.000 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:07 2026
+===== power_JL =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=8448 instructions=2496 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               422620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 42262000 ps
+CPU Time:      0.970 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:13 2026
+===== queue_mod =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=61 instructions=13 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                 3270
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 327000 ps
+CPU Time:      0.950 seconds;       Data structure size:   0.1Mb
+Tue Dec 22 10:26:20 2026
+===== saxpy =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=713 instructions=186 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                35870
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3587000 ps
+CPU Time:      1.020 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:26 2026
+===== simplew =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=796 instructions=280 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                40020
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 4002000 ps
+CPU Time:      0.960 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:32 2026
+===== sort =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=3028 instructions=1350 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               151620
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 15162000 ps
+CPU Time:      0.970 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:38 2026
+===== strcmpw =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=511 instructions=211 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                25770
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2577000 ps
+CPU Time:      0.980 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:45 2026
+===== strcpyw =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=8015 instructions=2725 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time               400970
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 40097000 ps
+CPU Time:      1.030 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:51 2026
+===== strlenw =====
+Command: /tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/simv -l sim.log +program=program.mem +max_cycles=2000000
+Chronologic VCS simulator copyright 1991-2020
+Contains Synopsys proprietary information.
+Compiler version Q-2020.03-SP2-7_Full64; Runtime version Q-2020.03-SP2-7_Full64;  Dec 22 10:26 2026
+[RESULT] cycles=431 instructions=105 terminal_status=2
+$finish called from file "/tmp/team11lab2.BpBwF7/refill/build/sim/vcs/refill_20261222T102048Z_c0f1bc28/compile/inputs/testbench/testbench.sv", line 198.
+$finish at simulation time                21770
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2177000 ps
+CPU Time:      0.970 seconds;       Data structure size:   0.2Mb
+Tue Dec 22 10:26:57 2026

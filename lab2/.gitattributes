@@ -1,0 +1,4 @@
+# Preserve the exact input and evidence bytes recorded by the course tools.
+** -text
+*.pdf binary
+*.zip binary

@@ -1,0 +1,6 @@
+python3 dse/dse.py run --sim-summary "build/sim/vcs/refill_20261222T102048Z_c0f1bc28/summary.json" --name refill
+Prepared library: /tmp/team11lab2.BpBwF7/refill/build/dse/lib/aiarch_lab2_1.lib
+Run directory: /tmp/team11lab2.BpBwF7/refill/build/dse/runs/refill_20261222T103432Z_ea14d8d6
+Cell Area: 140622.226 um^2; cells: 29916; worst slack: 20.860 ns; timing: MET
+Mean CPI: 3.904237486; eligible: True
+Summary: /tmp/team11lab2.BpBwF7/refill/build/dse/runs/refill_20261222T103432Z_ea14d8d6/summary.json

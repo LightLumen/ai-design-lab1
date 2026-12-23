@@ -58,17 +58,23 @@ run_one wide     16 1 1 1
 - results/配置名/dse/ 下含 summary.json、summary.csv、run_manifest.json、综合入口日志、面积与关键路径等原始报告。run_manifest.json 的 simulation_summary.sha256 绑定同一配置的 sim/summary.json。原日志的绝对路径、时间戳和随机后缀会随运行改变，无需复用原服务器路径。
 - 默认实现另在全新解压的原包中直接覆盖六个 RTL 及文件清单，通过全量测试并比对 cases.csv。
 
-## Verdi 波形
+## 波形复现与读图
+
+在上面生成的 parallel 目录运行。以下命令使用独立的仿真目录，避免与 56 例全量结果混用。
 
 ```bash
 cd "$WORK/parallel"
-make test NAME=waves WAVES=1 TEST_ARGS='--case 05-loop --case 12-copy'
+tag="waves_$(date +%Y%m%d%H%M%S)"
+make test NAME="$tag" WAVES=1 TEST_ARGS='--case 05-loop --case 12-copy'
 for p in 05-loop 12-copy; do
-  vcd2fsdb build/sim/vcs/waves_*/cases/"$p"/pipeline.vcd -o "$p.fsdb"
+  vcd2fsdb build/sim/vcs/"${tag}"_*/cases/"$p"/pipeline.vcd -o "$p.fsdb"
 done
 verdi -ssf 05-loop.fsdb
 # 关闭上一窗口后
 verdi -ssf 12-copy.fsdb
 ```
 
-在 testbench.pipeline_0 中观察 clock、pc、redirect、d_valid、x_valid、committing（05-loop，2598–2655 ns）。访存图观察 data_cmd、mem2proc_response、memory_access.pending、mem2proc_tag、d_wait、w_value（12-copy，210–265 ns）。报告中 response 与 return_tag 分别是 mem2proc_response 与 mem2proc_tag 的显示别名，数值按无符号十进制显示。
+信号根路径为 `testbench.pipeline_0`，多位信号按无符号十进制显示。CPU 时钟为 5 ns，VCD 精度为 100 ps。报告第 3 页按本地 Icarus VCD 事件绘制，第 10 页保留原 VCS 仿真的 Verdi 截图。两种仿真使用相同的课程程序、RTL 和公开测试平台。
+
+- 图 1 的 05-loop 窗口为 2614–2657 ns，附录原图为 2598–2655 ns。观察 `clock pc x_cond x_a x_prediction taken redirect d_valid x_valid committing pipeline_commit_NPC pipeline_error_status`。比较 2617.5 和 2627.5 ns 沿后的两次 BGT。2632.5 ns 沿后 PC 为 12。仅在 x_valid 有效时解释 EX 判向，仅在 committing 有效时用 NPC 减 4 还原提交 PC。2642.5、2647.5 ns 沿后没有提交，2652.5 ns 沿后提交 HALT。
+- 图 2 的 12-copy 窗口为 214–260 ns，附录原图为 210–265 ns。观察 `clock hazard data_cmd data_addr proc2mem_data mem2proc_response memory_access.pending mem2proc_tag mem2proc_data d_wait pipeline_commit_wr_en pipeline_commit_wr_idx pipeline_commit_wr_data`。原图还显示 `w_value`，`response`、`return_tag` 对应 `mem2proc_response`、`mem2proc_tag`。226 ns 许可读请求，227.5 ns 锁存标签 2，246 ns 返回 10，247.5 ns 沿后写回接口有效并指向 r3。252.5 ns 沿后 STQ 的地址和数据分别是 4360、10。可在 writeback.out 中核对 PC=0x10 写 r3，在 memory.out 中核对 4104 和 4360 两个字节地址上的值。

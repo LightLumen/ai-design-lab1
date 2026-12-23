@@ -27,14 +27,25 @@ echo "$WORK"
 
 results/lanesN 下的 sim.log 由 VCS 生成，summary.json、summary.csv、run_manifest.json、area.rpt、timing.rpt 和 gates.rpt 由课程 DSE 入口与 Genus 生成。results/lanes18/xrun.log 是附加的 Xcelium 全量交叉验证。results/overview.csv 汇总三个 benchmark 帧及其算术平均值。run_manifest.json 中记录的 src/conv_accel_tb.sv 来自官方原包；随包的综合清单仅列出实现文件。核对 SHA-256 时保留 Linux LF 换行。
 
-运行以下命令可单独查看 C03 的背压和末次握手波形。全量日志使用独立文件保存，避免单例覆盖。
+## 波形复现与读图
+
+在上面生成的 lanes18 目录运行。一次全量仿真可以同时生成所有实例的 VCD，并保留 10 例的日志。用例名前缀均为 `conv_accel_tb`。全量波形较大时，可另开一个干净目录用 `make vcs CASE=C03 WAVES=1` 查看单例，避免覆盖全量 sim.log。
 
 ```bash
 cd "$WORK/lanes18"
 cp build/vcs/sim.log full_sim.log
-make vcs CASE=C03 WAVES=1
-vcd2fsdb build/vcs/conv_accel.vcd -o c03.fsdb
-verdi -ssf c03.fsdb
+make vcs WAVES=1
+vcd2fsdb build/vcs/conv_accel.vcd -o conv.fsdb
+verdi -ssf conv.fsdb
 ```
 
-观察 conv_accel_tb.c03 的 clk、busy、out_valid、out_ready、out_data 和 done。将 out_data 设为有符号十进制。第 1 帧在 2410–2440 ns 期间 out_ready 为低，待接收值 846 保持至 2445 ns。2455 ns 接收末值 940，done 拉高一周期。
+报告第 5、6 页为本地 Icarus VCD 的实际时间戳，第 10 页为原 VCS 单例仿真的 Verdi 截图。按 ns 显示时间，仿真精度 1 ps，时钟 10 ns。输出数据和部分和按有符号十进制读数。用上升沿前的 `rst_n out_valid out_ready out_data` 判断传输，用沿后的 `busy out_valid done` 判断状态变化。公开测试平台在沿前、沿后各 1 ns 进行相应检查。
+
+| 图号 | 实例与窗口（ns） | 信号和核对点 |
+| --- | --- | --- |
+| 3 | c02，1007–1073 | clk、start、dut.tap_group、dut.partial_sum、out_valid、out_ready、out_data、done。1035、1055 ns 接收 524288、−520192。 |
+| 4 | c03，1178–1263 | clk、start、busy、out_valid、out_ready、out_data。1195 ns 接受 start，1235 ns 首次接收 16833。附录窗口为 1175–1268。 |
+| 5 | c03，2396–2474 | clk、busy、out_valid、out_ready、out_data、done。2410–2440 ns 下游未就绪，2445 ns 接收 846，2455 ns 接收 940，done 仅在 2455–2465 ns 为高。附录窗口为 2376–2476。 |
+| 6 | c05，452–538 | clk、rst_n、busy、out_valid、out_ready、out_data、done。510 ns 拉低 rst_n，515 ns 上升沿取消旧帧，done 保持为低。重载后可在 955–1075 ns 观察第二帧。 |
+
+对照 c09 的 1195–2095 ns。90 次传输连续发生，故用时 90 拍。c03 第 1 帧也交付 90 项，但额外停顿 36 拍，不能把它计入三帧基准。
